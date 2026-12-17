@@ -16,3 +16,9 @@ To submit (not done yet): join the round with `makefun desk join` from a directo
 `DESK.json` (plus optionally a root licence file, a README and make.fun's `.makefun/` files), then
 send the leaf's files as a pull request against makedotfun/spec-rego or on the desk while the round
 is open. A Solana wallet is needed only to claim a reward (USDC escrow), not to enter.
+
+![make.fun badge](https://make.fun/badge/desk-spec-rego-20261211.svg)
+![rank](https://make.fun/badge/desk-spec-rego-20261211/p220043-cpu/spec-rego-count/rank.svg)
+![reward](https://make.fun/badge/desk-spec-rego-20261211/p220043-cpu/spec-rego-count/reward.svg)
+
+Bounty: https://make.fun/bounty/desk-spec-rego-20261211
