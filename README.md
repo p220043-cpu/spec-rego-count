@@ -21,4 +21,4 @@ is open. A Solana wallet is needed only to claim a reward (USDC escrow), not to 
 ![rank](https://make.fun/badge/desk-spec-rego-20261211/p220043-cpu/spec-rego-count/rank.svg)
 ![reward](https://make.fun/badge/desk-spec-rego-20261211/p220043-cpu/spec-rego-count/reward.svg)
 
-Bounty: https://make.fun/bounty/desk-spec-rego-20261211
+[View this bounty on make.fun](https://make.fun/bounty/desk-spec-rego-20261211)
